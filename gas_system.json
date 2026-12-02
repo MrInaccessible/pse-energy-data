@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "degraded",
   "source": "ENTSOG Transparency Platform",
   "operator": "GAZ-SYSTEM",
   "operator_key": "PL-TSO-0002",
@@ -3058,5 +3058,12 @@
   "history": {
     "file": "gas_history.json",
     "days_retained": 75
-  }
+  },
+  "stale": true,
+  "degraded_at": "2026-12-02T12:14:39.573909",
+  "last_good_generated_at": "2026-11-30T12:03:54.760100",
+  "fetch_errors": [
+    "Cieszyn / Cesky Tesin exit: po 3 próbach: HTTPSConnectionPool(host='transparency.entsog.eu', port=443): Read timed out. (read timeout=45)"
+  ],
+  "degraded_reason": "Nie udało się pobrać kompletnego zestawu punktów ENTSOG. Zachowano ostatni pełny snapshot zamiast publikować zaniżone dane."
 }
