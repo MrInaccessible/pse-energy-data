@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:55:09.887609",
-  "days_retained": 47,
+  "generated_at": "2026-12-13T11:55:08.917612",
+  "days_retained": 48,
   "days": [
     {
       "date": "2026-10-22",
@@ -6485,6 +6485,144 @@
           "category": "hydro",
           "energy_mwh": 2951.7532499999998,
           "share_pct": 0.5463955215882274
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "summary": {
+        "demand_energy_mwh": 492371.37999999995,
+        "generation_by_fuel_mwh": 497478.6904999999,
+        "max_demand_mw": 23427.285,
+        "max_demand_time": "2026-12-12 11:15:00",
+        "max_pv_wind_share_pct": 39.70624583391013,
+        "max_pv_wind_share_time": "2026-12-12 05:30:00"
+      },
+      "fuel_mix": [
+        {
+          "fuel": "hard_coal",
+          "label": "Węgiel kamienny",
+          "energy_mwh": 163472.11475,
+          "share_pct": 32.86012403580532
+        },
+        {
+          "fuel": "wind_onshore",
+          "label": "Wiatr",
+          "energy_mwh": 143539.91799999995,
+          "share_pct": 28.8534807100446
+        },
+        {
+          "fuel": "lignite",
+          "label": "Węgiel brunatny",
+          "energy_mwh": 97611.91475000001,
+          "share_pct": 19.62132582038708
+        },
+        {
+          "fuel": "natural_gas",
+          "label": "Gaz ziemny",
+          "energy_mwh": 51629.298250000014,
+          "share_pct": 10.378192922818274
+        },
+        {
+          "fuel": "solar",
+          "label": "PV",
+          "energy_mwh": 8737.486749999996,
+          "share_pct": 1.7563539739196121
+        },
+        {
+          "fuel": "biomass",
+          "label": "Biomasa",
+          "energy_mwh": 7944.099250000002,
+          "share_pct": 1.5968722684414165
+        },
+        {
+          "fuel": "other",
+          "label": "Inne",
+          "energy_mwh": 7309.776499999996,
+          "share_pct": 1.4693647465890798
+        },
+        {
+          "fuel": "coal_derived_gas",
+          "label": "Gaz z węgla",
+          "energy_mwh": 5101.814749999999,
+          "share_pct": 1.0255343288920231
+        },
+        {
+          "fuel": "oil",
+          "label": "Olej",
+          "energy_mwh": 4649.0077500000025,
+          "share_pct": 0.934513947788886
+        },
+        {
+          "fuel": "other_renewable",
+          "label": "Inne OZE",
+          "energy_mwh": 3031.34975,
+          "share_pct": 0.6093426327373515
+        },
+        {
+          "fuel": "pumped_storage",
+          "label": "Hydro szczytowo-pompowe",
+          "energy_mwh": 1848.671,
+          "share_pct": 0.37160807795444667
+        },
+        {
+          "fuel": "hydro_run_of_river",
+          "label": "Hydro przepływowe",
+          "energy_mwh": 1673.981000000001,
+          "share_pct": 0.3364930060255518
+        },
+        {
+          "fuel": "hydro_reservoir",
+          "label": "Hydro zbiornikowe",
+          "energy_mwh": 929.2579999999996,
+          "share_pct": 0.18679352859637707
+        }
+      ],
+      "mix_chart": [
+        {
+          "category": "hard_coal",
+          "energy_mwh": 163472.11475,
+          "share_pct": 32.86012403580532
+        },
+        {
+          "category": "wind",
+          "energy_mwh": 143539.91799999995,
+          "share_pct": 28.8534807100446
+        },
+        {
+          "category": "lignite",
+          "energy_mwh": 97611.91475000001,
+          "share_pct": 19.62132582038708
+        },
+        {
+          "category": "natural_gas",
+          "energy_mwh": 51629.298250000014,
+          "share_pct": 10.378192922818274
+        },
+        {
+          "category": "other",
+          "energy_mwh": 17060.599,
+          "share_pct": 3.4294130232699893
+        },
+        {
+          "category": "biomass_other_renewable",
+          "energy_mwh": 10975.449000000002,
+          "share_pct": 2.2062149011787677
+        },
+        {
+          "category": "solar",
+          "energy_mwh": 8737.486749999996,
+          "share_pct": 1.7563539739196121
+        },
+        {
+          "category": "hydro",
+          "energy_mwh": 2603.2390000000005,
+          "share_pct": 0.5232865346219289
+        },
+        {
+          "category": "pumped_storage",
+          "energy_mwh": 1848.671,
+          "share_pct": 0.37160807795444667
         }
       ]
     }
