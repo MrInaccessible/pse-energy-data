@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "degraded",
   "source": "ENTSOG Transparency Platform",
   "operator": "GAZ-SYSTEM",
   "operator_key": "PL-TSO-0002",
@@ -3028,5 +3028,14 @@
   "history": {
     "file": "gas_history.json",
     "days_retained": 89
-  }
+  },
+  "stale": true,
+  "degraded_at": "2026-12-15T11:56:56.965473",
+  "last_good_generated_at": "2026-12-14T11:55:38.057392",
+  "fetch_errors": [
+    "GCP GAZ-SYSTEM/ONTRAS exit: po 3 próbach: 503 Server Error: Service Unavailable for url: https://transparency.entsog.eu/api/v1/operationaldatas?pointDirection=PL-TSO-0002ITP-00497exit&from=2026-12-07&to=2026-12-16&indicator=Physical+Flow%2CNomination%2CRenomination%2CFirm+Technical%2CFirm+Booked%2CFirm+Available&periodType=day&limit=-1",
+    "Santaka exit: po 3 próbach: 503 Server Error: Service Unavailable for url: https://transparency.entsog.eu/api/v1/operationaldatas?pointDirection=PL-TSO-0002ITP-00556exit&from=2026-12-07&to=2026-12-16&indicator=Physical+Flow%2CNomination%2CRenomination%2CFirm+Technical%2CFirm+Booked%2CFirm+Available&periodType=day&limit=-1",
+    "GIM Kawerna exit: po 3 próbach: 503 Server Error: Service Unavailable for url: https://transparency.entsog.eu/api/v1/operationaldatas?pointDirection=PL-TSO-0002UGS-00424exit&from=2026-12-07&to=2026-12-16&indicator=Physical+Flow%2CNomination%2CRenomination%2CFirm+Technical%2CFirm+Booked%2CFirm+Available&periodType=day&limit=-1"
+  ],
+  "degraded_reason": "Nie udało się pobrać kompletnego zestawu punktów ENTSOG. Zachowano ostatni pełny snapshot zamiast publikować zaniżone dane."
 }
